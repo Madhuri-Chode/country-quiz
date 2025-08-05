@@ -1,0 +1,153 @@
+body {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  background-color: #343964;
+}
+.finishButton {
+  width: 80px;
+  height: 40px;
+  background-color: #e65895;
+  color: white;
+  font-weight: bold;
+  border: 2px solid #e65895;
+  margin: auto 45%;
+}
+.finishButton:hover {
+  background-color: white;
+  color: #e65895;
+  border: 2px solid white;
+}
+
+.container {
+  background-color: #393f6e;
+  width: 1000px;
+  height: 500px;
+  margin: 20px auto;
+  padding-top: 1px;
+}
+.header {
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  color: white;
+}
+.numbers {
+  width: 100%;
+  height: 60px;
+
+  margin: 20px auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+.numbers button:hover {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: white;
+  color: #e65895;
+  font-size: 20px;
+  font-weight: bold;
+  border: solid white 2px;
+}
+button.questionNumbers {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #e65895;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  border: solid 2px #e65895;
+}
+
+.currentQuestion {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: white;
+  color: #e65895;
+  font-size: 20px;
+  font-weight: bold;
+  border: solid white 2px;
+}
+
+@media (max-width: 600px) {
+  body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #343964;
+  }
+
+  .header {
+    border: 2px solid black;
+    width: 100%;
+    height: 20%;
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    color: white;
+  }
+  .container {
+    background-color: #393f6e;
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: row;
+
+    padding-top: 1px;
+  }
+  .numbers {
+    width: 20%;
+    height: 100%;
+    padding: 10px;
+    margin: 2px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 5px;
+  }
+  button.questionNumbers {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #e65895;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border: solid 2px #e65895;
+  }
+
+  .currentQuestion {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    color: #e65895;
+    font-size: 20px;
+    font-weight: bold;
+    border: solid 2px white;
+  }
+  .numbers button:hover {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: white;
+    color: #e65895;
+    font-size: 20px;
+    font-weight: bold;
+    border: solid white 2px;
+  }
+}
